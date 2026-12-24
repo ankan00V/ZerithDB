@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { BaseQueue } from "./queue-base.js";
 import { queueTableNames } from "./queue-db.js";
 

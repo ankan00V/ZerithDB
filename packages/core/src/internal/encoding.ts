@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Converts a Uint8Array to a hex-encoded string.
  */

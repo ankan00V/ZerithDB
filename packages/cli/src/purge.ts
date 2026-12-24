@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import chalk from "chalk";
 import fs from "node:fs";
 import os from "node:os";

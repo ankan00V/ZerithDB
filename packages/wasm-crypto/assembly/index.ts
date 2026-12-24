@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 // Galois Field (2^8) constants
 const PRIMITIVE = 0x011b; // x^8 + x^4 + x^3 + x + 1
 

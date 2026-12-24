@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 import logging, json, datetime
 from .formatter import format_for_datadog, DatadogPluginOptions
 

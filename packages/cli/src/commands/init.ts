@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import path from "path";
 import fs from "fs/promises";
 import ora from "ora";

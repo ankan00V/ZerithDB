@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import "fake-indexeddb/auto";
 import { describe, it, expect, afterAll } from "vitest";
 import { createApp } from "./create-app.js";

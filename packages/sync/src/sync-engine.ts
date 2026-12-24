@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import * as Y from "yjs";
 import { IndexeddbPersistence } from "y-indexeddb";
 import type { ZerithDBConfig, SyncState, SyncPlugin } from "zerithdb-core";

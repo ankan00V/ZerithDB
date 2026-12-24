@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 ﻿import type { DocumentRef, RefChangeCallback, SubscribeOptions } from "./types";
 import { extractRefs } from "./ref";
 import { hydrateDocument, type CollectionAdapter } from "./hydrate";

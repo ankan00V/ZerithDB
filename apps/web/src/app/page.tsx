@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 "use client";
 import SocialGraph from "../components/SocialGraph";
 import Link from "next/link";

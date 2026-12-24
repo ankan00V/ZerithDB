@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { Logger } from "zerithdb-core";
 import type { Document, Identity, QueryFilter, SyncState, ZerithDBConfig } from "zerithdb-core";
 export type { Document, Identity, QueryFilter, SyncState, ZerithDBConfig };

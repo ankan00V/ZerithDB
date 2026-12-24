@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { type Table } from "dexie";
 import { v7 as uuidv7 } from "uuid";
 import type { GraphNode, GraphEdge, GraphNodeId, EdgeLabel, GraphTraversalResult } from "zerithdb-core";

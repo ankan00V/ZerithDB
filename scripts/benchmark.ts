@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Benchmark script comparing local-first databases: ZerithDB, PouchDB, and RxDB
  * Uses fake-indexeddb as a polyfill for Node.js compatibility

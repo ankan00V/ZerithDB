@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export type QueuedMutationStatus = "pending" | "acknowledged" | "failed";
 export type QueuedMutationDirection = "outbox" | "inbox";
 

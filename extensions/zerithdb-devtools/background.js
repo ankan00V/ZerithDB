@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Message bridge: content script (inspected page) → DevTools panel.
  */

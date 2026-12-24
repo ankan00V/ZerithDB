@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Enumeration of all structured error codes in ZerithDB.
  * Use these to handle specific error conditions in application code.

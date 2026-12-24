@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 "use client";
 
 import { createContext, useContext, useEffect, useMemo, useState } from "react";

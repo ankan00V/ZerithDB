@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import React, { createContext, useState, useEffect } from "react";
 import { createApp } from "zerithdb-sdk";
 import type { ZerithDBApp, ZerithDBConfig } from "zerithdb-sdk";

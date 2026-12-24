@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * @internal
  * Application-level metrics for the ZerithDB signaling server.

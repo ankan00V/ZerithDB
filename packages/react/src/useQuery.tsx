@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import React, { useEffect, useState, useCallback } from "react";
 import type { QueryFilter } from "zerithdb-sdk";
 import { liveQuery } from "dexie";

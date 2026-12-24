@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { ZerithDBError, ErrorCode } from "zerithdb-core";
 
 /**

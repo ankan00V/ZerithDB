@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export default function PricingPage() {
   return (
     <div className="min-h-screen flex items-center justify-center bg-background">

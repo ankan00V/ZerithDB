@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import type { PeerId } from "zerithdb-core";
 import { EventEmitter } from "zerithdb-core";
 import type { NetworkManager } from "zerithdb-network";

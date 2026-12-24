@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 export interface SignableAuthManager {
   sign(payload: string): Promise<string>;
 }

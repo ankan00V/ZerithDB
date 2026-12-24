@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import Dexie, { type Table } from "dexie";
 import type { QueuedMutation } from "./types.js";
 

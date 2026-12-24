@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** UUID v4 peer identifier — assigned on connection */
 export type PeerId = string;
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import Link from "next/link";
 import Image from "next/image";
 import type { Metadata } from "next";

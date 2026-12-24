@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 """
 generate_dataset.py — Synthetic dataset generator for ZerithDB load testing
 Issue: #123 | Author: topshe23

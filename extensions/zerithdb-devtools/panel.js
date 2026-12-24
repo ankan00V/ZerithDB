@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 const MAX_POINTS = 60;
 const RTC_WARN_BYTES = 512 * 1024;
 const RTC_DANGER_BYTES = 2 * 1024 * 1024;

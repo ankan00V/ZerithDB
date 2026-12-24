@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import fs from "node:fs/promises";
 import path from "node:path";
 import chalk from "chalk";

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import type { Document } from "zerithdb-core";
 
 export type BackupSnapshot = {

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { describe, expect, it, vi } from "vitest";
 import { createZerithGraphQL } from "./index.js";
 import type { CollectionSchema, ZerithGraphQLApp } from "./types.js";

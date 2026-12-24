@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { generateSchema } from "./schemaGenerator.js";
 import { generateResolvers } from "./resolvers.js";
 import type { CollectionSchema, ZerithGraphQLApp, ZerithGraphQLResult } from "./types.js";

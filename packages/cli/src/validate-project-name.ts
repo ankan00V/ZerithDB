@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import validate from "validate-npm-package-name";
 import chalk from "chalk";
 

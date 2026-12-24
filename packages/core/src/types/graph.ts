@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** Unique identifier for a graph node */
 export type GraphNodeId = string;
 

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { toTypeName } from "./schemaGenerator.js";
 import type { CollectionSchema, ZerithGraphQLApp } from "./types.js";
 

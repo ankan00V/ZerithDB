@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * @internal
  * OpenTelemetry SDK bootstrap for the ZerithDB signaling server.

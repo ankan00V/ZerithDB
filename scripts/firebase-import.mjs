@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * scripts/firebase-import.mjs
  *

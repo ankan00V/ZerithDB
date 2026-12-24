@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 name: 🤖 AI Code Review & Labeler
 
 # Uses pull_request_target so it runs with repo secrets even for fork PRs.

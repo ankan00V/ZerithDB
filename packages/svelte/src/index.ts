@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { readable, derived } from "svelte/store";
 import { createApp } from "zerithdb-sdk";
 import type { ZerithDBConfig } from "zerithdb-sdk";

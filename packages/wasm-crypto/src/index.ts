@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { wasmBase64 } from "./wasm-base64";
 
 function decodeBase64(b64: string): Uint8Array {

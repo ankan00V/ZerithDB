@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Benchmark script for ZerithDB query performance: Cursors vs Full Scan
  */

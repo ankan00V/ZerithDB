@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** Supported GraphQL scalar type names for schema fields */
 export type GraphQLScalarType = "String" | "Int" | "Float" | "Boolean" | "ID";
 

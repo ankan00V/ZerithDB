@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Abstraction over the transport used for signaling communication.
  * Both WebSocket and HTTP long-polling implement this interface,

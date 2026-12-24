@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * zerithdb-utils — Internal shared utilities
  * Not for public consumption. Not exported from zerithdb-sdk.

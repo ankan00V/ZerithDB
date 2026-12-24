@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { createAuth0Client } from "@auth0/auth0-spa-js";
 import { AuthManager } from "zerithdb-auth";
 import type { Auth0Config, ZerithAuth0Identity } from "./types.js";

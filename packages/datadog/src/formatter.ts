@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { ZerithLogEntry, DatadogLogPayload, DatadogPluginOptions, LogLevel } from "./types";
 
 /** Datadog status string per log level */

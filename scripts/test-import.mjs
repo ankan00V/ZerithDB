@@ -1,4 +1,7 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Quick self-test for firebase-import.mjs
  * Run: node scripts/test-import.mjs

@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { describe, it, expect, vi, beforeEach, afterEach } from "vitest";
 import {
   isPlainObject,

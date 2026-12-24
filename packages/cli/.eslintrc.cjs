@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** @type {import("eslint").Linter.Config} */
 module.exports = {
   root: true,

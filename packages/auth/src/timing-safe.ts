@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Compares two Uint8Array buffers in constant time to protect against timing attacks.
  * Highly critical for secure verification in authentication and network components.

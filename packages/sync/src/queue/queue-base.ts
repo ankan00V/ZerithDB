@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import type { Table } from "dexie";
 import { EventEmitter } from "zerithdb-core";
 import { getQueueDb, type QueueTableName } from "./queue-db.js";

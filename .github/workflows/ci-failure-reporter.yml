@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 name: 📋 CI Failure Reporter
 
 # When CI fails on a PR, post a structured comment explaining exactly what

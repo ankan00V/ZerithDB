@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { execa } from "execa";
 import chalk from "chalk";
 import ora from "ora";

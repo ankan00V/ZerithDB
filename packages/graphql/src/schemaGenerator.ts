@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import type { CollectionSchema, FieldDef } from "./types.js";
 
 function toTypeName(collectionName: string): string {

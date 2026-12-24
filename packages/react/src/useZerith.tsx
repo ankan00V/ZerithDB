@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 import { useContext } from "react";
 import type { ZerithDBApp } from "zerithdb-sdk";
 import { ZerithContext } from "./context";

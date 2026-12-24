@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /** Unique identifier for a document — UUID v7 string */
 export type DocumentId = string;
 

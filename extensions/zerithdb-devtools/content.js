@@ -1,3 +1,6 @@
+// Copyright (c) 2026 Ankan Ghosh
+// All rights reserved.
+
 /**
  * Relays memory snapshots from the inspected page to the extension background.
  * Listens for CustomEvents dispatched by zerithdb-devtools MemoryCollector.

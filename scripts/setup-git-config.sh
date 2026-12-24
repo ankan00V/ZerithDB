@@ -1,4 +1,7 @@
 #!/usr/bin/env sh
+# Copyright (c) 2026 Ankan Ghosh
+# All rights reserved.
+
 # scripts/setup-git-config.sh
 #
 # Registers the custom `ours-then-install` merge driver for pnpm-lock.yaml.
